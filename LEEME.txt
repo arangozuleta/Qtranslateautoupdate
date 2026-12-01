@@ -1,32 +1,24 @@
 ===============================================================================
-  PARCHE QTRANSLATE - Reactivar el traductor de Google
+  ASISTENTE QTRANSLATE - NEXOMEDIA ASISTENCIA INFORMATICA
 ===============================================================================
 
-QUE HACE ESTE PARCHE
---------------------
-Reemplaza el motor de Google Translate en QTranslate por una version con
-endpoints actualizados que no requieren generacion dinamica de tokens (tk):
+QUE INCLUYE ESTE PAQUETE
+------------------------
+1. Instalador integrado del programa (detecta 'QTranslate.6.10.0.exe' en esta
+   misma carpeta y permite instalarlo con un clic).
+2. Parche actualizado de Google Translate (endpoints funcionales sin error de
+   token tk, soporte de deteccion de idioma y lectura por voz).
+3. Interfaz grafica con registro en tiempo real y opcion de restauracion.
 
-  Traduccion y deteccion de idioma:
-      https://clients5.google.com/translate_a/t?client=dict-chrome-ex
-  Voz / pronunciacion:
-      https://translate.google.com/translate_tts?client=tw-ob
+COMO USARLO
+-----------
+1. Descomprime TODOS los archivos de este ZIP en una carpeta.
+2. (Opcional) Si aun no tienes QTranslate instalado, coloca el archivo
+   'QTranslate.6.10.0.exe' en esta misma carpeta junto a INSTALAR.bat.
+3. Haz doble clic en INSTALAR.bat y acepta los permisos de administrador.
+4. En la ventana grafica:
+   - Pulsa "1. Instalar Programa" si necesitas instalar QTranslate.
+   - Pulsa "2. Aplicar Parche" para actualizar el motor de Google Translate.
 
-COMO INSTALARLO
----------------
-1. Descomprime TODOS los archivos de este ZIP en una misma carpeta.
-2. Haz doble clic en INSTALAR.bat.
-3. Acepta los permisos de administrador de Windows.
-
-El instalador cerrara QTranslate, hara copia de seguridad del archivo original,
-copiara el nuevo Service.js en UTF-8 sin BOM, activara Google como traductor
-predeterminado y volvera a abrir el programa.
-
-INSTALACION MANUAL (Si el antivirus bloquea el .bat)
-----------------------------------------------------
-1. Cierra QTranslate completamente desde el icono junto al reloj.
-2. Copia el archivo Service.js dentro de:
-      C:\Program Files (x86)\QTranslate\Services\Google Translate\
-   (o en C:\Program Files\QTranslate\Services\Google Translate\)
-3. Abre QTranslate y selecciona Google como servicio de traduccion.
+solucion diseñada por nexomedia
 ===============================================================================
