@@ -71,14 +71,12 @@ function extractResult(parsed) {
     }
     if (!isArray(parsed)) return result;
 
-    // Formato 1: Respuesta array directa de dict-chrome-ex [["texto traducido", "es"]] o ["texto"]
     for (var i = 0; i < parsed.length; i++) {
         var item = parsed[i];
         if (isArray(item)) {
             if (typeof item[0] === "string") {
                 result.text += item[0];
             } else if (isArray(item[0])) {
-                // Formato 2: Respuesta anidada tipo gtx [[["texto", "origen", ...]], null, "es"]
                 for (var j = 0; j < item.length; j++) {
                     if (isArray(item[j]) && typeof item[j][0] === "string") {
                         result.text += item[j][0];
